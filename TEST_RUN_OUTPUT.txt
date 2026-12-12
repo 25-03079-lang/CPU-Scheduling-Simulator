@@ -1,0 +1,25 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_duplicate_pid_rejected (test_scheduling_algorithms.SchedulingTests.test_duplicate_pid_rejected) ... ok
+test_fcfs_completion_times (test_scheduling_algorithms.SchedulingTests.test_fcfs_completion_times) ... ok
+test_idle_time_is_recorded (test_scheduling_algorithms.SchedulingTests.test_idle_time_is_recorded) ... ok
+test_negative_arrival_rejected (test_scheduling_algorithms.SchedulingTests.test_negative_arrival_rejected) ... ok
+test_nonpositive_quantum_rejected (test_scheduling_algorithms.SchedulingTests.test_nonpositive_quantum_rejected) ... ok
+test_round_robin_returns_all_processes (test_scheduling_algorithms.SchedulingTests.test_round_robin_returns_all_processes) ... ok
+test_run_all_contains_four_algorithms (test_scheduling_algorithms.SchedulingTests.test_run_all_contains_four_algorithms) ... ok
+test_sjf_completion_times (test_scheduling_algorithms.SchedulingTests.test_sjf_completion_times) ... ok
+test_srtf_completion_times (test_scheduling_algorithms.SchedulingTests.test_srtf_completion_times) ... ok
+test_zero_burst_rejected (test_scheduling_algorithms.SchedulingTests.test_zero_burst_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
